@@ -19,6 +19,7 @@ I like understanding how systems work – from hardware and networks to software
 
 - **[dbinator](https://github.com/Salero-tech/dbinator)** – Alternative web UI for Amix dB meters, running on an ESP32 (C++ / Svelte). In use at two music venues in Schaffhausen.
 - **[watchCat](https://github.com/Salero-tech/watchCat)** – Watches Docker containers for new images in the registry and sends notifications via Discord or email.
+- **[system-config](https://github.com/Salero-tech/system-config)** – My NixOS + Home Manager setup and dotfiles, managed declaratively with Nix flakes (sanitized public version).
 - **Homelab** – Proxmox server running Nextcloud and Vaultwarden for my circle of friends.
 
 <sub>Some of these are older projects – they show where I started, not where I am today.</sub>
